@@ -1,0 +1,2551 @@
+{
+  "nodes": [
+    {
+      "id": "entity-admins",
+      "type": "entity",
+      "data": {
+        "label": "admins",
+        "isLocked": true
+      },
+      "position": {
+        "x": 567.3571178509394,
+        "y": 157.5599296136978
+      },
+      "width": 120,
+      "height": 44,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 567.3571178509394,
+        "y": 157.5599296136978
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-admins-id",
+      "type": "attribute",
+      "data": {
+        "label": "id",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 762.3571178509394,
+        "y": 162.5599296136978
+      },
+      "width": 120,
+      "height": 50
+    },
+    {
+      "id": "attr-admins-name",
+      "type": "attribute",
+      "data": {
+        "label": "name",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 746.5825599661589,
+        "y": 236.39907984097417
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 745.9228060107725,
+        "y": 235.73932588558773
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-admins-email",
+      "type": "attribute",
+      "data": {
+        "label": "email",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 681.3202111589064,
+        "y": 287.8003513166227
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 680.6604572035201,
+        "y": 287.14059736123625
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-admins-email_verified_at",
+      "type": "attribute",
+      "data": {
+        "label": "email_verified_at",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 461.67543679122525,
+        "y": 276.64407111954745
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 461.0156828358389,
+        "y": 275.984317164161
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-admins-password",
+      "type": "attribute",
+      "data": {
+        "label": "password",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 390.48154665398334,
+        "y": 227.21581724156957
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 389.821792698597,
+        "y": 226.55606328618313
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-admins-remember_token",
+      "type": "attribute",
+      "data": {
+        "label": "remember_token",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 391.74151752026194,
+        "y": 144.79986559426945
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 391.0817635648756,
+        "y": 144.140111638883
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-admins-created_at",
+      "type": "attribute",
+      "data": {
+        "label": "created_at",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 480.4231985799761,
+        "y": 37.837961256789356
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 479.76344462458974,
+        "y": 37.17820730140292
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-admins-updated_at",
+      "type": "attribute",
+      "data": {
+        "label": "updated_at",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 668.7315932305582,
+        "y": 35.2807090001192
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 668.0718392751719,
+        "y": 34.62095504473277
+      },
+      "dragging": false
+    },
+    {
+      "id": "entity-articles",
+      "type": "entity",
+      "data": {
+        "label": "articles",
+        "isLocked": true
+      },
+      "position": {
+        "x": 554.3687634156278,
+        "y": -208.92240477307905
+      },
+      "width": 120,
+      "height": 44,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 554.3687634156278,
+        "y": -208.92240477307905
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-articles-id",
+      "type": "attribute",
+      "data": {
+        "label": "id",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 755.9663029694923,
+        "y": -238.22961045317427
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 755.9663029694923,
+        "y": -238.22961045317427
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-articles-admin_id",
+      "type": "attribute",
+      "data": {
+        "label": "admin_id",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 774.3696783878985,
+        "y": -158.818423255987
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 774.3696783878985,
+        "y": -158.818423255987
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-articles-title",
+      "type": "attribute",
+      "data": {
+        "label": "title",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 733.1914710864955,
+        "y": -94.74910364627743
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 733.1914710864955,
+        "y": -94.74910364627743
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-articles-slug",
+      "type": "attribute",
+      "data": {
+        "label": "slug",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 431.93621396021786,
+        "y": -98.7076273785961
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 431.93621396021786,
+        "y": -98.7076273785961
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-articles-body",
+      "type": "attribute",
+      "data": {
+        "label": "body",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 369.64588008644864,
+        "y": -169.37448654217013
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 369.64588008644864,
+        "y": -169.37448654217013
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-articles-image",
+      "type": "attribute",
+      "data": {
+        "label": "image",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 366.9371289324886,
+        "y": -243.50764209626584
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 366.9371289324886,
+        "y": -243.50764209626584
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-articles-status",
+      "type": "attribute",
+      "data": {
+        "label": "status",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 402.63357785577085,
+        "y": -332.15538466886346
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 402.63357785577085,
+        "y": -332.15538466886346
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-articles-published_at",
+      "type": "attribute",
+      "data": {
+        "label": "published_at",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 513.7457044281373,
+        "y": -375.1125777062067
+      },
+      "width": 120,
+      "height": 50
+    },
+    {
+      "id": "attr-articles-created_at",
+      "type": "attribute",
+      "data": {
+        "label": "created_at",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 660.6185359939864,
+        "y": -367.1955302415695
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 660.6185359939864,
+        "y": -367.1955302415695
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-articles-updated_at",
+      "type": "attribute",
+      "data": {
+        "label": "updated_at",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 733.4649331539388,
+        "y": -308.40424227495146
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 733.4649331539388,
+        "y": -308.40424227495146
+      },
+      "dragging": false
+    },
+    {
+      "id": "entity-broadcast_histories",
+      "type": "entity",
+      "data": {
+        "label": "broadcast_histories",
+        "isLocked": true
+      },
+      "position": {
+        "x": 1072.5975395538644,
+        "y": -83.40703002178388
+      },
+      "width": 180,
+      "height": 44,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 1072.5975395538644,
+        "y": -83.40703002178388
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-broadcast_histories-id",
+      "type": "attribute",
+      "data": {
+        "label": "id",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 1267.5975395538644,
+        "y": -94.24112495105862
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 1267.5975395538644,
+        "y": -94.24112495105862
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-broadcast_histories-admin_id",
+      "type": "attribute",
+      "data": {
+        "label": "admin_id",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 1240.0001263337822,
+        "y": -10.207545066030974
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 1240.0001263337822,
+        "y": -10.207545066030974
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-broadcast_histories-title",
+      "type": "attribute",
+      "data": {
+        "label": "title",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 1159.7589567678715,
+        "y": 56.63411237568101
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 1159.7589567678715,
+        "y": 56.63411237568101
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-broadcast_histories-message",
+      "type": "attribute",
+      "data": {
+        "label": "message",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 1018.7096661262306,
+        "y": 61.643447730140394
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 1018.7096661262306,
+        "y": 61.643447730140394
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-broadcast_histories-recipient_type",
+      "type": "attribute",
+      "data": {
+        "label": "recipient_type",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 899.9797570615805,
+        "y": -59.06765736789613
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 899.9797570615805,
+        "y": -59.06765736789613
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-broadcast_histories-recipient_count",
+      "type": "attribute",
+      "data": {
+        "label": "recipient_count",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 918.4528678124009,
+        "y": -139.9706558204042
+      },
+      "width": 120,
+      "height": 50
+    },
+    {
+      "id": "attr-broadcast_histories-status",
+      "type": "attribute",
+      "data": {
+        "label": "status",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 971.2073813384064,
+        "y": -209.22095239829778
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 971.2073813384064,
+        "y": -209.22095239829778
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-broadcast_histories-created_at",
+      "type": "attribute",
+      "data": {
+        "label": "created_at",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 1092.464053318454,
+        "y": -237.1993148131608
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 1092.464053318454,
+        "y": -237.1993148131608
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-broadcast_histories-updated_at",
+      "type": "attribute",
+      "data": {
+        "label": "updated_at",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 1208.3319364752329,
+        "y": -191.46978394381517
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 1208.3319364752329,
+        "y": -191.46978394381517
+      },
+      "dragging": false
+    },
+    {
+      "id": "entity-notifications",
+      "type": "entity",
+      "data": {
+        "label": "notifications",
+        "isLocked": true
+      },
+      "position": {
+        "x": 1036.4656367386465,
+        "y": 303.4469900438033
+      },
+      "width": 130,
+      "height": 44,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 1036.4656367386465,
+        "y": 303.4469900438033
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-notifications-id",
+      "type": "attribute",
+      "data": {
+        "label": "id",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 1210.245604807501,
+        "y": 296.3212575117201
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 1210.245604807501,
+        "y": 296.3212575117201
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-notifications-user_id",
+      "type": "attribute",
+      "data": {
+        "label": "user_id",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 1162.178084506708,
+        "y": 385.516561094612
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 1162.178084506708,
+        "y": 385.516561094612
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-notifications-type",
+      "type": "attribute",
+      "data": {
+        "label": "type",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 1058.3990821883322,
+        "y": 447.55681664028185
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 1058.3990821883322,
+        "y": 447.55681664028185
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-notifications-message",
+      "type": "attribute",
+      "data": {
+        "label": "message",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 868.0712085850654,
+        "y": 292.57163596131903
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 924.1527215459502,
+        "y": 330.464550124079
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-notifications-read_at",
+      "type": "attribute",
+      "data": {
+        "label": "read_at",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 910.5112724473565,
+        "y": 209.1278850714973
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 966.5927854082413,
+        "y": 247.02079923425725
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-notifications-created_at",
+      "type": "attribute",
+      "data": {
+        "label": "created_at",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 1035.6633336906764,
+        "y": 164.7900137477933
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 1091.7448466515611,
+        "y": 202.68292791055325
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-notifications-updated_at",
+      "type": "attribute",
+      "data": {
+        "label": "updated_at",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 1156.1152182406663,
+        "y": 207.12595392882832
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 1156.1152182406663,
+        "y": 207.12595392882832
+      },
+      "dragging": false
+    },
+    {
+      "id": "entity-tax_bills",
+      "type": "entity",
+      "data": {
+        "label": "tax_bills",
+        "isLocked": true
+      },
+      "position": {
+        "x": -56.08151296088474,
+        "y": 583.8705390609449
+      },
+      "width": 120,
+      "height": 44,
+      "selected": false,
+      "positionAbsolute": {
+        "x": -56.08151296088474,
+        "y": 583.8705390609449
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_bills-id",
+      "type": "attribute",
+      "data": {
+        "label": "id",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 184.38998403442721,
+        "y": 643.4363354553192
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 184.38998403442721,
+        "y": 643.4363354553192
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_bills-tax_object_id",
+      "type": "attribute",
+      "data": {
+        "label": "tax_object_id",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 104.54154602660581,
+        "y": 694.67188447359
+      },
+      "width": 120,
+      "height": 50
+    },
+    {
+      "id": "attr-tax_bills-year",
+      "type": "attribute",
+      "data": {
+        "label": "year",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 23.63584542566818,
+        "y": 747.9349794619893
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 28.182995125199383,
+        "y": 788.8593267577701
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_bills-amount",
+      "type": "attribute",
+      "data": {
+        "label": "amount",
+        "isPrimary": false
+      },
+      "position": {
+        "x": -105.79887134743755,
+        "y": 719.1363646982919
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": -105.79887134743755,
+        "y": 719.1363646982919
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_bills-due_date",
+      "type": "attribute",
+      "data": {
+        "label": "due_date",
+        "isPrimary": false
+      },
+      "position": {
+        "x": -191.25172164790618,
+        "y": 664.3575531433821
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": -186.704571948375,
+        "y": 705.2819004391629
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_bills-status",
+      "type": "attribute",
+      "data": {
+        "label": "status",
+        "isPrimary": false
+      },
+      "position": {
+        "x": -221.0815129608845,
+        "y": 588.8705390609449
+      },
+      "width": 120,
+      "height": 50
+    },
+    {
+      "id": "attr-tax_bills-payment_date",
+      "type": "attribute",
+      "data": {
+        "label": "payment_date",
+        "isPrimary": false
+      },
+      "position": {
+        "x": -217.01890327858305,
+        "y": 517.9306746780389
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": -212.47175357905186,
+        "y": 558.8550219738197
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_bills-payment_method",
+      "type": "attribute",
+      "data": {
+        "label": "payment_method",
+        "isPrimary": false
+      },
+      "position": {
+        "x": -174.00611684040544,
+        "y": 452.5418471575565
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": -174.00611684040544,
+        "y": 452.5418471575565
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_bills-created_at",
+      "type": "attribute",
+      "data": {
+        "label": "created_at",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 216.1318493724887,
+        "y": 511.65479325146214
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 216.1318493724887,
+        "y": 511.65479325146214
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_bills-updated_at",
+      "type": "attribute",
+      "data": {
+        "label": "updated_at",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 228.8303044804584,
+        "y": 575.5279042054341
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 228.8303044804584,
+        "y": 575.5279042054341
+      },
+      "dragging": false
+    },
+    {
+      "id": "entity-tax_objects",
+      "type": "entity",
+      "data": {
+        "label": "tax_objects",
+        "isLocked": true
+      },
+      "position": {
+        "x": -53.180606691765846,
+        "y": 232.8305822571367
+      },
+      "width": 120,
+      "height": 44,
+      "selected": false,
+      "positionAbsolute": {
+        "x": -53.180606691765846,
+        "y": 232.8305822571367
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_objects-id",
+      "type": "attribute",
+      "data": {
+        "label": "id",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 125.14651107661956,
+        "y": 163.5604704981272
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 125.14651107661956,
+        "y": 163.5604704981272
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_objects-user_id",
+      "type": "attribute",
+      "data": {
+        "label": "user_id",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 128.61335403718044,
+        "y": 242.14575811544626
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 128.61335403718044,
+        "y": 242.14575811544626
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_objects-type",
+      "type": "attribute",
+      "data": {
+        "label": "type",
+        "isPrimary": false
+      },
+      "position": {
+        "x": -197.9759835582239,
+        "y": 272.355965764398
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": -197.9759835582239,
+        "y": 272.355965764398
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_objects-object_number",
+      "type": "attribute",
+      "data": {
+        "label": "object_number",
+        "isPrimary": false
+      },
+      "position": {
+        "x": -212.48073544628454,
+        "y": 199.21947967699646
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": -212.48073544628454,
+        "y": 199.21947967699646
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_objects-name",
+      "type": "attribute",
+      "data": {
+        "label": "name",
+        "isPrimary": false
+      },
+      "position": {
+        "x": -159.43065561842062,
+        "y": 126.3857447527476
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": -159.43065561842062,
+        "y": 126.3857447527476
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_objects-created_at",
+      "type": "attribute",
+      "data": {
+        "label": "created_at",
+        "isPrimary": false
+      },
+      "position": {
+        "x": -52.46719317322571,
+        "y": 82.04787342904356
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": -52.46719317322571,
+        "y": 82.04787342904356
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_objects-updated_at",
+      "type": "attribute",
+      "data": {
+        "label": "updated_at",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 74.04755764280613,
+        "y": 97.10091541289125
+      },
+      "width": 120,
+      "height": 50
+    },
+    {
+      "id": "entity-tax_uploads",
+      "type": "entity",
+      "data": {
+        "label": "tax_uploads",
+        "isLocked": true
+      },
+      "position": {
+        "x": -29.1803941751432,
+        "y": -131.0052952865943
+      },
+      "width": 126,
+      "height": 44,
+      "selected": false,
+      "positionAbsolute": {
+        "x": -29.1803941751432,
+        "y": -131.0052952865943
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_uploads-id",
+      "type": "attribute",
+      "data": {
+        "label": "id",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 206.72435105881658,
+        "y": -182.74413544982872
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 206.72435105881658,
+        "y": -182.74413544982872
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_uploads-admin_id",
+      "type": "attribute",
+      "data": {
+        "label": "admin_id",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 176.30593377862579,
+        "y": -109.93048780650598
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 176.30593377862579,
+        "y": -109.93048780650598
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_uploads-original_filename",
+      "type": "attribute",
+      "data": {
+        "label": "original_filename",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 11.09398286457079,
+        "y": -11.553962516701205
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 11.09398286457079,
+        "y": -11.553962516701205
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_uploads-storage_path",
+      "type": "attribute",
+      "data": {
+        "label": "storage_path",
+        "isPrimary": false
+      },
+      "position": {
+        "x": -133.13983287973264,
+        "y": -19.471009981338597
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": -133.13983287973264,
+        "y": -19.471009981338597
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_uploads-status",
+      "type": "attribute",
+      "data": {
+        "label": "status",
+        "isPrimary": false
+      },
+      "position": {
+        "x": -203.34721421813902,
+        "y": -92.7768849664584
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": -203.34721421813902,
+        "y": -92.7768849664584
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_uploads-total_rows",
+      "type": "attribute",
+      "data": {
+        "label": "total_rows",
+        "isPrimary": false
+      },
+      "position": {
+        "x": -199.4584258182346,
+        "y": -181.42462753905585
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": -199.4584258182346,
+        "y": -181.42462753905585
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_uploads-processed_rows",
+      "type": "attribute",
+      "data": {
+        "label": "processed_rows",
+        "isPrimary": false
+      },
+      "position": {
+        "x": -154.52542151954202,
+        "y": -267.4333542901075
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": -154.52542151954202,
+        "y": -267.4333542901075
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_uploads-error_message",
+      "type": "attribute",
+      "data": {
+        "label": "error_message",
+        "isPrimary": false
+      },
+      "position": {
+        "x": -46.05231076872164,
+        "y": -310.3905473274509
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": -46.05231076872164,
+        "y": -310.3905473274509
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_uploads-created_at",
+      "type": "attribute",
+      "data": {
+        "label": "created_at",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 86.59626765239494,
+        "y": -300.55645239817625
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 86.59626765239494,
+        "y": -300.55645239817625
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-tax_uploads-updated_at",
+      "type": "attribute",
+      "data": {
+        "label": "updated_at",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 171.02790213553416,
+        "y": -247.64073562851422
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 171.02790213553416,
+        "y": -247.64073562851422
+      },
+      "dragging": false
+    },
+    {
+      "id": "entity-users",
+      "type": "entity",
+      "data": {
+        "label": "users",
+        "isLocked": true
+      },
+      "position": {
+        "x": 568,
+        "y": 544
+      },
+      "width": 120,
+      "height": 44,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 568,
+        "y": 544
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-users-id",
+      "type": "attribute",
+      "data": {
+        "label": "id",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 778.157165665104,
+        "y": 568.7043153646351
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 778.157165665104,
+        "y": 568.7043153646351
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-users-name",
+      "type": "attribute",
+      "data": {
+        "label": "name",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 734.4256359096127,
+        "y": 646.3153471420076
+      },
+      "width": 120,
+      "height": 50
+    },
+    {
+      "id": "attr-users-email",
+      "type": "attribute",
+      "data": {
+        "label": "email",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 691.1204668035683,
+        "y": 702.1237431982406
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 691.1204668035683,
+        "y": 702.1237431982406
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-users-nik",
+      "type": "attribute",
+      "data": {
+        "label": "nik",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 557.3833291108087,
+        "y": 727.1678595385679
+      },
+      "width": 120,
+      "height": 50
+    },
+    {
+      "id": "attr-users-phone",
+      "type": "attribute",
+      "data": {
+        "label": "phone",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 465.12506788984865,
+        "y": 685.0349233837665
+      },
+      "width": 120,
+      "height": 50
+    },
+    {
+      "id": "attr-users-email_verified_at",
+      "type": "attribute",
+      "data": {
+        "label": "email_verified_at",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 396.2912647493905,
+        "y": 637.7118602314574
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 656.2912647493905,
+        "y": 1329.7118602314574
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-users-password",
+      "type": "attribute",
+      "data": {
+        "label": "password",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 360.27261805454725,
+        "y": 552.8539361629172
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 360.27261805454725,
+        "y": 552.8539361629172
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-users-role",
+      "type": "attribute",
+      "data": {
+        "label": "role",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 407.36840707732136,
+        "y": 419.0451181910593
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 407.36840707732136,
+        "y": 419.0451181910593
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-users-remember_token",
+      "type": "attribute",
+      "data": {
+        "label": "remember_token",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 468.40484843059653,
+        "y": 363.5748469521812
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 468.40484843059653,
+        "y": 363.5748469521812
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-users-created_at",
+      "type": "attribute",
+      "data": {
+        "label": "created_at",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 691.1595776208176,
+        "y": 379.4761950911727
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 691.1595776208176,
+        "y": 379.4761950911727
+      },
+      "dragging": false
+    },
+    {
+      "id": "attr-users-updated_at",
+      "type": "attribute",
+      "data": {
+        "label": "updated_at",
+        "isPrimary": false
+      },
+      "position": {
+        "x": 759.9426562051622,
+        "y": 433.5671820480417
+      },
+      "width": 120,
+      "height": 50,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 759.9426562051622,
+        "y": 433.5671820480417
+      },
+      "dragging": false
+    },
+    {
+      "id": "rel-0",
+      "type": "relationship",
+      "data": {
+        "label": "mengelola"
+      },
+      "position": {
+        "x": 553.4854129814981,
+        "y": -55.93026335288586
+      },
+      "width": 120,
+      "height": 80,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 553.4854129814981,
+        "y": -55.93026335288586
+      },
+      "dragging": false
+    },
+    {
+      "id": "rel-1",
+      "type": "relationship",
+      "data": {
+        "label": "mengelola"
+      },
+      "position": {
+        "x": 814.5137544489404,
+        "y": 27.503847159718674
+      },
+      "width": 120,
+      "height": 80,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 814.5137544489404,
+        "y": 27.503847159718674
+      },
+      "dragging": false
+    },
+    {
+      "id": "rel-2",
+      "type": "relationship",
+      "data": {
+        "label": "memiliki"
+      },
+      "position": {
+        "x": 903.2237596621391,
+        "y": 460.16575845549244
+      },
+      "width": 120,
+      "height": 80,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 903.2237596621391,
+        "y": 460.16575845549244
+      },
+      "dragging": false
+    },
+    {
+      "id": "rel-3",
+      "type": "relationship",
+      "data": {
+        "label": "terdapat"
+      },
+      "position": {
+        "x": 6.949920172136089,
+        "y": 388.91247593546393
+      },
+      "width": 120,
+      "height": 80,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 6.949920172136089,
+        "y": 388.91247593546393
+      },
+      "dragging": false
+    },
+    {
+      "id": "rel-4",
+      "type": "relationship",
+      "data": {
+        "label": "mempunyai"
+      },
+      "position": {
+        "x": 223.1240578833308,
+        "y": 368.9755711399652
+      },
+      "width": 120,
+      "height": 80,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 223.1240578833308,
+        "y": 368.9755711399652
+      },
+      "dragging": false
+    },
+    {
+      "id": "rel-5",
+      "type": "relationship",
+      "data": {
+        "label": "mengelola"
+      },
+      "position": {
+        "x": 272.94622150164093,
+        "y": 8.76203812832236
+      },
+      "width": 120,
+      "height": 80,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 272.94622150164093,
+        "y": 8.76203812832236
+      },
+      "dragging": false
+    },
+    {
+      "id": "relationship-1765806489672",
+      "type": "relationship",
+      "position": {
+        "x": 586.6880374312977,
+        "y": 318.1444220783283
+      },
+      "data": {
+        "label": "Edit",
+        "isLocked": true
+      },
+      "width": 120,
+      "height": 80,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 586.6880374312977,
+        "y": 318.1444220783283
+      },
+      "dragging": false
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-attr-admins-id-entity",
+      "source": "attr-admins-id",
+      "target": "entity-admins",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-admins-name-entity",
+      "source": "attr-admins-name",
+      "target": "entity-admins",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-admins-email-entity",
+      "source": "attr-admins-email",
+      "target": "entity-admins",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-admins-email_verified_at-entity",
+      "source": "attr-admins-email_verified_at",
+      "target": "entity-admins",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-admins-password-entity",
+      "source": "attr-admins-password",
+      "target": "entity-admins",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-admins-remember_token-entity",
+      "source": "attr-admins-remember_token",
+      "target": "entity-admins",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-admins-created_at-entity",
+      "source": "attr-admins-created_at",
+      "target": "entity-admins",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-admins-updated_at-entity",
+      "source": "attr-admins-updated_at",
+      "target": "entity-admins",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-articles-id-entity",
+      "source": "attr-articles-id",
+      "target": "entity-articles",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-articles-admin_id-entity",
+      "source": "attr-articles-admin_id",
+      "target": "entity-articles",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-articles-title-entity",
+      "source": "attr-articles-title",
+      "target": "entity-articles",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-articles-slug-entity",
+      "source": "attr-articles-slug",
+      "target": "entity-articles",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-articles-body-entity",
+      "source": "attr-articles-body",
+      "target": "entity-articles",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-articles-image-entity",
+      "source": "attr-articles-image",
+      "target": "entity-articles",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-articles-status-entity",
+      "source": "attr-articles-status",
+      "target": "entity-articles",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-articles-published_at-entity",
+      "source": "attr-articles-published_at",
+      "target": "entity-articles",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-articles-created_at-entity",
+      "source": "attr-articles-created_at",
+      "target": "entity-articles",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-articles-updated_at-entity",
+      "source": "attr-articles-updated_at",
+      "target": "entity-articles",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-broadcast_histories-id-entity",
+      "source": "attr-broadcast_histories-id",
+      "target": "entity-broadcast_histories",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-broadcast_histories-admin_id-entity",
+      "source": "attr-broadcast_histories-admin_id",
+      "target": "entity-broadcast_histories",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-broadcast_histories-title-entity",
+      "source": "attr-broadcast_histories-title",
+      "target": "entity-broadcast_histories",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-broadcast_histories-message-entity",
+      "source": "attr-broadcast_histories-message",
+      "target": "entity-broadcast_histories",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-broadcast_histories-recipient_type-entity",
+      "source": "attr-broadcast_histories-recipient_type",
+      "target": "entity-broadcast_histories",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-broadcast_histories-recipient_count-entity",
+      "source": "attr-broadcast_histories-recipient_count",
+      "target": "entity-broadcast_histories",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-broadcast_histories-status-entity",
+      "source": "attr-broadcast_histories-status",
+      "target": "entity-broadcast_histories",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-broadcast_histories-created_at-entity",
+      "source": "attr-broadcast_histories-created_at",
+      "target": "entity-broadcast_histories",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-broadcast_histories-updated_at-entity",
+      "source": "attr-broadcast_histories-updated_at",
+      "target": "entity-broadcast_histories",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-notifications-id-entity",
+      "source": "attr-notifications-id",
+      "target": "entity-notifications",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-notifications-user_id-entity",
+      "source": "attr-notifications-user_id",
+      "target": "entity-notifications",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-notifications-type-entity",
+      "source": "attr-notifications-type",
+      "target": "entity-notifications",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-notifications-message-entity",
+      "source": "attr-notifications-message",
+      "target": "entity-notifications",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-notifications-read_at-entity",
+      "source": "attr-notifications-read_at",
+      "target": "entity-notifications",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-notifications-created_at-entity",
+      "source": "attr-notifications-created_at",
+      "target": "entity-notifications",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-notifications-updated_at-entity",
+      "source": "attr-notifications-updated_at",
+      "target": "entity-notifications",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_bills-id-entity",
+      "source": "attr-tax_bills-id",
+      "target": "entity-tax_bills",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_bills-tax_object_id-entity",
+      "source": "attr-tax_bills-tax_object_id",
+      "target": "entity-tax_bills",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_bills-year-entity",
+      "source": "attr-tax_bills-year",
+      "target": "entity-tax_bills",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_bills-amount-entity",
+      "source": "attr-tax_bills-amount",
+      "target": "entity-tax_bills",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_bills-due_date-entity",
+      "source": "attr-tax_bills-due_date",
+      "target": "entity-tax_bills",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_bills-status-entity",
+      "source": "attr-tax_bills-status",
+      "target": "entity-tax_bills",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_bills-payment_date-entity",
+      "source": "attr-tax_bills-payment_date",
+      "target": "entity-tax_bills",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_bills-payment_method-entity",
+      "source": "attr-tax_bills-payment_method",
+      "target": "entity-tax_bills",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_bills-created_at-entity",
+      "source": "attr-tax_bills-created_at",
+      "target": "entity-tax_bills",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_bills-updated_at-entity",
+      "source": "attr-tax_bills-updated_at",
+      "target": "entity-tax_bills",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_objects-id-entity",
+      "source": "attr-tax_objects-id",
+      "target": "entity-tax_objects",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_objects-user_id-entity",
+      "source": "attr-tax_objects-user_id",
+      "target": "entity-tax_objects",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_objects-type-entity",
+      "source": "attr-tax_objects-type",
+      "target": "entity-tax_objects",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_objects-object_number-entity",
+      "source": "attr-tax_objects-object_number",
+      "target": "entity-tax_objects",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_objects-name-entity",
+      "source": "attr-tax_objects-name",
+      "target": "entity-tax_objects",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_objects-created_at-entity",
+      "source": "attr-tax_objects-created_at",
+      "target": "entity-tax_objects",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_objects-updated_at-entity",
+      "source": "attr-tax_objects-updated_at",
+      "target": "entity-tax_objects",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_uploads-id-entity",
+      "source": "attr-tax_uploads-id",
+      "target": "entity-tax_uploads",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_uploads-admin_id-entity",
+      "source": "attr-tax_uploads-admin_id",
+      "target": "entity-tax_uploads",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_uploads-original_filename-entity",
+      "source": "attr-tax_uploads-original_filename",
+      "target": "entity-tax_uploads",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_uploads-storage_path-entity",
+      "source": "attr-tax_uploads-storage_path",
+      "target": "entity-tax_uploads",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_uploads-status-entity",
+      "source": "attr-tax_uploads-status",
+      "target": "entity-tax_uploads",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_uploads-total_rows-entity",
+      "source": "attr-tax_uploads-total_rows",
+      "target": "entity-tax_uploads",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_uploads-processed_rows-entity",
+      "source": "attr-tax_uploads-processed_rows",
+      "target": "entity-tax_uploads",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_uploads-error_message-entity",
+      "source": "attr-tax_uploads-error_message",
+      "target": "entity-tax_uploads",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_uploads-created_at-entity",
+      "source": "attr-tax_uploads-created_at",
+      "target": "entity-tax_uploads",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-tax_uploads-updated_at-entity",
+      "source": "attr-tax_uploads-updated_at",
+      "target": "entity-tax_uploads",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-users-id-entity",
+      "source": "attr-users-id",
+      "target": "entity-users",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-users-name-entity",
+      "source": "attr-users-name",
+      "target": "entity-users",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-users-email-entity",
+      "source": "attr-users-email",
+      "target": "entity-users",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-users-nik-entity",
+      "source": "attr-users-nik",
+      "target": "entity-users",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-users-phone-entity",
+      "source": "attr-users-phone",
+      "target": "entity-users",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-users-email_verified_at-entity",
+      "source": "attr-users-email_verified_at",
+      "target": "entity-users",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-users-password-entity",
+      "source": "attr-users-password",
+      "target": "entity-users",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-users-role-entity",
+      "source": "attr-users-role",
+      "target": "entity-users",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-users-remember_token-entity",
+      "source": "attr-users-remember_token",
+      "target": "entity-users",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-users-created_at-entity",
+      "source": "attr-users-created_at",
+      "target": "entity-users",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-attr-users-updated_at-entity",
+      "source": "attr-users-updated_at",
+      "target": "entity-users",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "id": "e-articles-rel-0",
+      "source": "entity-articles",
+      "target": "rel-0",
+      "type": "floating",
+      "style": {
+        "stroke": "#1e3a8a",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "e-rel-0-admins",
+      "source": "rel-0",
+      "target": "entity-admins",
+      "type": "floating",
+      "style": {
+        "stroke": "#1e3a8a",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "e-broadcast_histories-rel-1",
+      "source": "entity-broadcast_histories",
+      "target": "rel-1",
+      "type": "floating",
+      "style": {
+        "stroke": "#1e3a8a",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "e-rel-1-admins",
+      "source": "rel-1",
+      "target": "entity-admins",
+      "type": "floating",
+      "style": {
+        "stroke": "#1e3a8a",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "e-notifications-rel-2",
+      "source": "entity-notifications",
+      "target": "rel-2",
+      "type": "floating",
+      "style": {
+        "stroke": "#1e3a8a",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "e-rel-2-users",
+      "source": "rel-2",
+      "target": "entity-users",
+      "type": "floating",
+      "style": {
+        "stroke": "#1e3a8a",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "e-tax_bills-rel-3",
+      "source": "entity-tax_bills",
+      "target": "rel-3",
+      "type": "floating",
+      "style": {
+        "stroke": "#1e3a8a",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "e-rel-3-tax_objects",
+      "source": "rel-3",
+      "target": "entity-tax_objects",
+      "type": "floating",
+      "style": {
+        "stroke": "#1e3a8a",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "e-tax_objects-rel-4",
+      "source": "entity-tax_objects",
+      "target": "rel-4",
+      "type": "floating",
+      "style": {
+        "stroke": "#1e3a8a",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "e-rel-4-users",
+      "source": "rel-4",
+      "target": "entity-users",
+      "type": "floating",
+      "style": {
+        "stroke": "#1e3a8a",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "e-tax_uploads-rel-5",
+      "source": "entity-tax_uploads",
+      "target": "rel-5",
+      "type": "floating",
+      "style": {
+        "stroke": "#1e3a8a",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "e-rel-5-admins",
+      "source": "rel-5",
+      "target": "entity-admins",
+      "type": "floating",
+      "style": {
+        "stroke": "#1e3a8a",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "source": "relationship-1765806489672",
+      "sourceHandle": "top",
+      "target": "entity-admins",
+      "targetHandle": "bottom",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      },
+      "id": "reactflow__edge-relationship-1765806489672top-entity-adminsbottom"
+    },
+    {
+      "source": "relationship-1765806489672",
+      "sourceHandle": "bottom",
+      "target": "entity-users",
+      "targetHandle": "top",
+      "type": "floating",
+      "style": {
+        "stroke": "#64748b",
+        "strokeWidth": 1.5
+      },
+      "id": "reactflow__edge-relationship-1765806489672bottom-entity-userstop"
+    }
+  ],
+  "version": "1.0.0"
+}
